@@ -74,3 +74,4 @@ RevPlay is a comprehensive music streaming platform designed for both listeners 
 
 ## License
 MIT
+
